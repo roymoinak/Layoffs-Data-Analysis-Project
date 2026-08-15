@@ -162,3 +162,18 @@ For detailed methodology and analytical reasoning, see:
 - `insights.md` : Detailed findings and interpretation
 - `data_dictionary.md` : Dataset columns and definitions
 - `visualizations.ipynb` : Visual exploration of the cleaned data
+
+## Key Figures Derived 
+
+- **12,000 employees** — largest single recorded layoff event.
+- **116 records** — complete workforce layoffs (`percentage_laid_off = 1`).
+- **January 2023** — highest monthly layoffs, approximately 84,714.
+- **United States** — approximately **66.87%** of recorded layoffs.
+- **Consumer** — highest absolute industry layoffs at approximately **45,182**.
+- **Finance** — highest number of recorded layoff events.
+- **Post-IPO** — highest stage-level recorded layoffs, approximately **204,132**.
+- **Top 10 companies** — approximately **25.69%** of all recorded layoffs.
+- **Loft** — highest number of separate recorded layoff events, with **6 events**.
+- **Very High Funding companies** — highest average recorded layoffs, approximately **442.56 per record**.
+
+Other important figures and insights are documented in the `insights.md`, `02_data_cleaning.sql`, `04_exploratory_analysis.sql`, and `visualization.ipynb ` files.
